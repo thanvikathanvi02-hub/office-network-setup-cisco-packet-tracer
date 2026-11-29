@@ -36,6 +36,4 @@ Successfully created and tested a small office network with DHCP-based IP config
 
 ## Network Topology
 
-## Network Topology
-
 ![Office Network Topology](office%20networkpng.png)
