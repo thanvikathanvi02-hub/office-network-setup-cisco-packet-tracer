@@ -33,3 +33,7 @@ Successfully created and tested a small office network with DHCP-based IP config
 
 ## Project File
 `Office_Network_Setup.pkt`
+
+## Network Topology
+
+![Office Network Topology](network-topology.png)
